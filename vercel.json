@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/kidney_stones_animation.html"
+    }
+  ]
+}
